@@ -1,4 +1,8 @@
+# Dataset Source
+ https://insideairbnb.com/get-the-data/
+
 # Inside-Airbnb-Barcelona-Market-Analysis
+
 Exploratory Data Analysis of Barcelona Airbnb listings using Python, Pandas, NumPy, Matplotlib and Seaborn. Includes data cleaning, feature engineering and visualisation to explore pricing, neighbourhoods, room types and availability.
 
 # Project Overview
